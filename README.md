@@ -1,16 +1,16 @@
-# No Asteroids - Мод-меню SX-19
+# No Asteroids - Мод-меню SX-19 и таблица Cheat Engine
 
 ![No Asteroids - Мод-меню](docs/screenshots/cover_wide.png)
 
-Бортовой терминал SX-19 на русском языке для одиночной игры и собственного кооперативного хоста. Работает на Windows, Steam Deck и macOS. В чужом сетевом лобби активные переключатели автоматически отключаются. Все сменные и боевые функции стартуют выключенными.
+Бортовой терминал SX-19 (13 функций), русская таблица Cheat Engine (.CT на 10 скриптов) и стартовое сохранение на `1 100 000 ₵` для Windows, Steam Deck и macOS. Мод-меню работает в одиночной игре и у собственного кооперативного хоста, а в чужом лобби активные переключатели автоматически отключаются. Все сменные и боевые функции стартуют выключенными.
 
 Проверено на актуальной сборке Steam `1.0.3-9c69d08d2`.
 
 ## Скачать
 
-- Полное мод-меню (`Windows` + `Steam Deck` + `macOS`) и обновления под патчи: [Boosty](https://boosty.to/cd_tixo/posts/e3df6474-7865-4719-8a58-c84be12d93ea?utm_source=github&utm_medium=readme&utm_campaign=no_asteroids)
-- Стартовое сохранение (`1 100 000 ₵`, все 8 инструментов, 6 слотов орудий, тяговый луч и полная прокачка скафандра): [GitHub Releases](https://github.com/neoru-droid/no-asteroids-mod-ru/releases)
-- Ранний доступ от `120 ₽` (откроется всем через 48 часов) и заказ разбора своей игры (`350 / 750 ₽`): [Boosty](https://boosty.to/cd_tixo?utm_source=github&utm_medium=readme&utm_campaign=order_game)
+- Полное мод-меню SX-19 (`Windows` + `Steam Deck` + `macOS`, ранний доступ 48 часов от `120 ₽`, откроется всем 28 ноября): [Boosty](https://boosty.to/cd_tixo/posts/e3df6474-7865-4719-8a58-c84be12d93ea?utm_source=github&utm_medium=readme&utm_campaign=no_asteroids)
+- Русская таблица Cheat Engine (`NoAsteroids-CheatTable-RU-v1.0.zip`) и стартовое сохранение (`NoAsteroids-Save-RU-v1.0.zip`): [GitHub Releases](https://github.com/neoru-droid/no-asteroids-mod-ru/releases)
+- Заказать разбор своей игры (`350 / 750 ₽`): [Boosty](https://boosty.to/cd_tixo?utm_source=github&utm_medium=readme&utm_campaign=order_game)
 - Каталог всех переводов и модов с поиском: [neoru-droid.github.io](https://neoru-droid.github.io/)
 
 ## Скриншоты из игры
@@ -18,6 +18,7 @@
 ![Смена и скафандр: кислород, джетпак и скорость 1.5x](docs/screenshots/02_sx19_suit.png)
 ![Бур и корабль: мощность бура 2x, арсенал и навыки скафандра](docs/screenshots/03_sx19_drill.png)
 ![Ресурсы и время: баланс 1 100 000 кредитов и заморозка таймера дней](docs/screenshots/04_sx19_resources.png)
+![Таблица Cheat Engine на русском поверх игрового HUD](docs/screenshots/ce_1.png)
 ![Лазер LX-6 на поверхности астероида с открытым арсеналом](docs/screenshots/06_gameplay_boosted.png)
 
 ## Функции терминала SX-19
@@ -40,7 +41,13 @@
 - `+10 дней до удара`: откат счётчика дня на 10 суток назад.
 - Заморозка таймера дней: завершённые смены не приближают столкновение.
 
-## Управление
+## Таблица для Cheat Engine (`NoAsteroids_RU_v1.0.CT`)
+
+- Автоматический поиск нужного игрового процесса из нескольких процессов `No Asteroids.exe`.
+- `+100 000` и `+1 000 000` кредитов, бесконечный кислород O₂, безлимитный трюм (`999 999`), бесконечное топливо джетпака H₂O₂, ускорение бега и прыжка `2x`, бесконечные заряды взрывчатки, открытие 6 слотов орудий и тягового луча, `+10` дней до удара и заморозка таймера дней.
+- Включайте нужные галочки по одной (не выделяйте всё через `Ctrl+A`). При снятии галочек трюм и скорость возвращаются к исходным значениям.
+
+## Управление мод-меню
 
 - `F1` или `F2` (на Mac также `Cmd+Shift+M`, на геймпаде `L3 + R3`) - открыть или закрыть терминал.
 - `Q / E` - переключение вкладок, `Стрелки / Enter` - выбор функций, `Esc` - закрыть.
@@ -50,6 +57,7 @@
 - **Windows:** распакуйте архив, запустите `NoAsteroids-Trainer-Setup.exe` и нажмите **Установить**. Для возврата исходной игры нажмите **Удалить** (оригинальный `app.asar` восстанавливается из резервной копии).
 - **Steam Deck / Linux:** в Desktop Mode распакуйте архив и выполните в терминале `chmod +x ./install-steamdeck.sh && ./install-steamdeck.sh --install`. Для удаления: `./install-steamdeck.sh --uninstall`.
 - **macOS:** распакуйте архив и откройте `install-macos.command` (или выполните `sh ./install-steamdeck.sh --install`). Для удаления: `sh ./install-steamdeck.sh --uninstall`.
+- **Cheat Engine (.CT):** откройте `NoAsteroids_RU_v1.0.CT` в Cheat Engine 7.5+, запустите игру и включайте нужные пункты по одному.
 
 ## Поддержка проекта
 
