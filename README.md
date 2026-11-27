@@ -4,12 +4,12 @@
 
 Бортовой терминал SX-19 (13 функций), русская таблица Cheat Engine (.CT на 10 скриптов) и стартовое сохранение на `1 100 000 ₵` для Windows, Steam Deck и macOS. Мод-меню работает в одиночной игре и у собственного кооперативного хоста, а в чужом лобби активные переключатели автоматически отключаются. Все сменные и боевые функции стартуют выключенными.
 
-Проверено на актуальной сборке Steam `1.0.3-9c69d08d2`.
+Проверено на актуальной сборке Steam `1.0.7-fa7cd4d3f` (подходит для `1.0.3 - 1.0.7+`).
 
 ## Скачать
 
-- Полное мод-меню SX-19 (`Windows` + `Steam Deck` + `macOS`, ранний доступ 48 часов от `120 ₽`, откроется всем 28 ноября): [Boosty](https://boosty.to/cd_tixo/posts/e3df6474-7865-4719-8a58-c84be12d93ea?utm_source=github&utm_medium=readme&utm_campaign=no_asteroids)
-- Русская таблица Cheat Engine (`NoAsteroids-CheatTable-RU-v1.1.zip`) и стартовое сохранение (`NoAsteroids-Save-RU-v1.0.zip`): [GitHub Releases](https://github.com/neoru-droid/no-asteroids-mod-ru/releases)
+- Полное мод-меню SX-19 `v1.1` (`Windows` + `Steam Deck` + `macOS`, ранний доступ 48 часов от `120 ₽`, откроется всем 29 ноября): [Boosty](https://boosty.to/cd_tixo/posts/e3df6474-7865-4719-8a58-c84be12d93ea?utm_source=github&utm_medium=readme&utm_campaign=no_asteroids)
+- Русская таблица Cheat Engine (`NoAsteroids-CheatTable-RU-v1.2.zip`) и стартовое сохранение под патч 1.0.7 (`NoAsteroids-Save-RU-v1.1.zip`): [GitHub Releases](https://github.com/neoru-droid/no-asteroids-mod-ru/releases)
 - Заказать разбор своей игры (`350 / 750 ₽`): [Boosty](https://boosty.to/cd_tixo?utm_source=github&utm_medium=readme&utm_campaign=order_game)
 - Каталог всех переводов и модов с поиском: [neoru-droid.github.io](https://neoru-droid.github.io/)
 
@@ -41,9 +41,9 @@
 - `+10 дней до удара`: откат счётчика дня на 10 суток назад.
 - Заморозка таймера дней: завершённые смены не приближают столкновение.
 
-## Таблица для Cheat Engine (`NoAsteroids_RU_v1.1.CT`)
+## Таблица для Cheat Engine (`NoAsteroids_RU_v1.2.CT`)
 
-- Подходит для сборок `1.0.3 - 1.0.7+`: исправлен сбой при добавлении кредитов на новых патчах (добавлена проверка типа числа V8, динамический поиск полей `credits` и `air` без привязки к порядку свойств и поддержка дробных значений).
+- Проверено на сборках `1.0.3 - 1.0.7` (`1.0.7-fa7cd4d3f`): поправлен сбой при добавлении кредитов, ускорение бега/прыжка и трюм теперь держатся между сменами.
 - Автоматический поиск нужного игрового процесса из нескольких процессов `No Asteroids.exe`.
 - `+100 000` и `+1 000 000` кредитов, бесконечный кислород O₂, безлимитный трюм (`999 999`), бесконечное топливо джетпака H₂O₂, ускорение бега и прыжка `2x`, бесконечные заряды взрывчатки, открытие 6 слотов орудий и тягового луча, `+10` дней до удара и заморозка таймера дней.
 - Включайте нужные галочки по одной (не выделяйте всё через `Ctrl+A`). При снятии галочек трюм и скорость возвращаются к исходным значениям.
@@ -58,7 +58,7 @@
 - **Windows:** распакуйте архив, запустите `NoAsteroids-Trainer-Setup.exe` и нажмите **Установить**. Для возврата исходной игры нажмите **Удалить** (оригинальный `app.asar` восстанавливается из резервной копии).
 - **Steam Deck / Linux:** в Desktop Mode распакуйте архив и выполните в терминале `chmod +x ./install-steamdeck.sh && ./install-steamdeck.sh --install`. Для удаления: `./install-steamdeck.sh --uninstall`.
 - **macOS:** распакуйте архив и откройте `install-macos.command` (или выполните `sh ./install-steamdeck.sh --install`). Для удаления: `sh ./install-steamdeck.sh --uninstall`.
-- **Cheat Engine (.CT):** откройте `NoAsteroids_RU_v1.1.CT` в Cheat Engine 7.5+, запустите игру и включайте нужные пункты по одному.
+- **Cheat Engine (.CT):** откройте `NoAsteroids_RU_v1.2.CT` в Cheat Engine 7.5+, запустите игру и включайте нужные пункты по одному.
 
 ## Поддержка проекта
 
