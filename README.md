@@ -8,10 +8,10 @@
 
 ## Скачать
 
-- Полное мод-меню SX-19 `v1.3` (`Windows` + `Steam Deck` + `macOS`, ранний доступ 48 часов, подписка от `120 ₽`, разово `150 ₽`, откроется всем 29 ноября): [Boosty](https://boosty.to/cd_tixo/posts/e3df6474-7865-4719-8a58-c84be12d93ea)
+- Полное мод-меню SX-19 `v1.3` (`Windows` + `Steam Deck` + `macOS`, ранний доступ: подписка `120 ₽/мес` на все релизы или разовый пост `150 ₽`, откроется всем **29 ноября в 10:00 UTC+10**): [Boosty](https://boosty.to/cd_tixo/posts/e3df6474-7865-4719-8a58-c84be12d93ea)
 - Русская таблица Cheat Engine (`NoAsteroids-CheatTable-RU-v1.3.zip`) и стартовое сохранение под патч 1.0.8 с защитой от перезаписи Steam Cloud (`NoAsteroids-Save-RU-v1.3.1.zip`): [GitHub Releases](https://github.com/neoru-droid/no-asteroids-mod-ru/releases)
-- Новости и выходы патчей в Telegram: [t.me/neoru_droid](https://t.me/neoru_droid)
-- Заказать разбор своей игры (`350 / 750 ₽`): [Boosty](https://boosty.to/cd_tixo)
+- Новости, патчи и открытия в Telegram: [@neoru_droid](https://t.me/neoru_droid)
+- Новые релизы выходят на 7 дней раньше (подписка `120 ₽/мес` на все релизы или разовый пост `150 ₽`), заказ разбора своей игры (`350 / 750 ₽`): [Boosty](https://boosty.to/cd_tixo)
 - Каталог всех переводов и модов с поиском: [neoru-droid.github.io](https://neoru-droid.github.io/)
 
 ## Скриншоты из игры
@@ -64,5 +64,5 @@
 
 ## Поддержка проекта
 
-- Все обновления и новинки на Boosty: [подписаться](https://boosty.to/cd_tixo)
+- Все обновления и новинки на Boosty (подписка `120 ₽/мес` на все релизы или разовый пост `150 ₽`): [подписаться](https://boosty.to/cd_tixo)
 - Профиль автора на GitHub: [neoru-droid](https://github.com/neoru-droid)
