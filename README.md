@@ -7,13 +7,9 @@
 Проверено на актуальной сборке Steam `1.0.9-2f2401a4d` (подходит для `1.0.3 - 1.0.9+`, включая кастомные астероиды).
 
 ## Скачать
-
-- Полное мод-меню SX-19 `v1.4` (`Windows` + `Steam Deck` + `macOS`, ранний доступ: подписка `120 ₽/мес` на все релизы или разовый пост `150 ₽`, откроется всем **29 ноября в 10:00 UTC+10**): [Boosty](https://boosty.to/cd_tixo/posts/e3df6474-7865-4719-8a58-c84be12d93ea)
-- Русская таблица Cheat Engine (`NoAsteroids-CheatTable-RU-v1.4.zip`) и стартовое сохранение под патч 1.0.9 с защитой от перезаписи Steam Cloud (`NoAsteroids-Save-RU-v1.4.zip`): [GitHub Releases](https://github.com/neoru-droid/no-asteroids-mod-ru/releases)
-- Страница игры с демо-видео и описанием: [neoru-droid.github.io/games/no-asteroids](https://neoru-droid.github.io/games/no-asteroids/)
-- Новости, патчи и открытия в Telegram: [@neoru_droid](https://t.me/neoru_droid)
-- Новые релизы выходят на 7 дней раньше (подписка `120 ₽/мес` на все релизы или разовый пост `150 ₽`), заказ разбора своей игры (`350 / 750 ₽`): [Boosty](https://boosty.to/cd_tixo)
-- Каталог всех переводов и модов с поиском: [neoru-droid.github.io](https://neoru-droid.github.io/)
+- **[Скачать мод-меню v1.4 (ZIP)](https://github.com/neoru-droid/no-asteroids-mod-ru/releases/download/v1.4.0/NoAsteroids-Trainer-RU-v1.4.zip)** · [Таблица .CT и другие файлы на GitHub Releases](https://github.com/neoru-droid/no-asteroids-mod-ru/releases)
+- **[Страница игры и все архивы на Boosty](https://boosty.to/cd_tixo/posts/e3df6474-7865-4719-8a58-c84be12d93ea)**
+- **Ранний доступ и заказ своей игры:** новинки на 7 дней раньше от `120 ₽`, своя игра в очередь - `350 ₽`, разбор вне очереди - `750 ₽` на [Boosty](https://boosty.to/cd_tixo)
 
 ## Скриншоты из игры
 
