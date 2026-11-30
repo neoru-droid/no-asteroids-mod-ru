@@ -1,5 +1,7 @@
 # No Asteroids - Мод-меню SX-19 и таблица Cheat Engine
 
+**[Живое видео-демо и скриншоты](https://neoru-droid.github.io/games/no-asteroids/)** · **[Фиксы патчей в Telegram](https://t.me/neoru_droid)** · **[Все архивы на Boosty](https://boosty.to/cd_tixo/posts/e3df6474-7865-4719-8a58-c84be12d93ea)**
+
 ![No Asteroids - Мод-меню](docs/screenshots/cover_wide.png)
 
 Бортовой терминал SX-19 (14 функций), русская таблица Cheat Engine (.CT на 10 скриптов) и стартовое сохранение на `1 100 000 ₵` для Windows, Steam Deck и macOS. Мод-меню работает в одиночной игре и у собственного кооперативного хоста, а в чужом лобби активные переключатели автоматически отключаются. Все сменные и боевые функции стартуют выключенными.
