@@ -1,3 +1,37 @@
+<!-- NEORU_EN_START -->
+[Русский ↓](#ru) · [English Showcase](https://neoru-droid.github.io/en/games/no-asteroids/) · [Boosty (EN/RU)](https://boosty.to/cd_tixo/posts/e3df6474-7865-4719-8a58-c84be12d93ea)
+
+# No Asteroids - Mod Menu & Cheat Engine Table (.CT)
+
+SX-19 Onboard Terminal v1.5 (14 options, drones, upgrades), 10-script Cheat Engine .CT table, and rev: 7 starter save with 1,100,000 credits.
+
+Interface: RU (EN update planned)
+
+## Features
+
+- Infinite O2 oxygen, H2O2 jetpack, unlimited cargo hold, charges and gadgets, 1x-3x speed, and shuttle teleport (Q/E roll locked while menu is open)
+- 1x-5x drill power, all 8 tools, 6 tool slots, tractor beam, suit skills, plus Drones & Upgrades panel (4 drones and max upgrades)
+- v1.5 pack verified on patch 1.0.12: SX-19 Onboard Terminal, 10-script .CT table with fast auto-attach, and rev: 7 starter save (1,100,000 credits)
+
+## Install
+
+1. Download the latest archive from Releases or Boosty and extract the full folder.
+2. On Windows run the setup `.exe`; on Steam Deck / Linux run `install-steamdeck.sh`. Uninstall restores original files in 1 click.
+
+VirusTotal: [NoAsteroids-Trainer-RU-v1.5.zip - 1/67](https://www.virustotal.com/gui/file/dc9b36978047e3a678fc2da7023c727177cd72cdd68d59113bd00985eed9af90) · [NoAsteroids-CheatMod-RU-v1.5.zip - 0/64](https://www.virustotal.com/gui/file/2f7ebf383b05ffd9db04adb24ed6f9e92fb528c25860517f5a720371d0e076a1) · [NoAsteroids-CheatTable-RU-v1.5.zip - 0/63](https://www.virustotal.com/gui/file/dbe148b5850310ad484a9540497d212ead2173746e7b7d6da188773a0ba623ab) · [NoAsteroids-Save-RU-v1.5.zip - 0/63](https://www.virustotal.com/gui/file/84b6983935ef22844a6f63b3601f4fe7a70444df6270680da15ccf13d950ca8b)
+
+## Links
+
+- [English Showcase (demo & screenshots)](https://neoru-droid.github.io/en/games/no-asteroids/)
+- [Boosty (downloads & early access)](https://boosty.to/cd_tixo/posts/e3df6474-7865-4719-8a58-c84be12d93ea)
+- [Telegram @neoru_droid (Steam patch fixes)](https://t.me/neoru_droid)
+- [All games catalog](https://neoru-droid.github.io/en/)
+<!-- NEORU_EN_END -->
+
+---
+
+<a id="ru"></a>
+
 # No Asteroids - Мод-меню SX-19 и таблица Cheat Engine
 
 **[Живое видео-демо и скриншоты](https://neoru-droid.github.io/games/no-asteroids/)** · **[Фиксы патчей в Telegram](https://t.me/neoru_droid)** · **[Все архивы на Boosty](https://boosty.to/cd_tixo/posts/e3df6474-7865-4719-8a58-c84be12d93ea)**
