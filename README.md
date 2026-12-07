@@ -1,5 +1,5 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#ru)
+[Русский ↓](#user-content-ru)
 
 # No Asteroids - SX-19 Onboard Terminal v1.7 & Cheat Engine Table (.CT)
 
@@ -64,7 +64,7 @@ Author: **neoru-droid**
 
 ---
 
-<a id="ru"></a>
+<a id="user-content-ru"></a>
 
 # No Asteroids - Бортовой терминал SX-19 v1.7 и таблица Cheat Engine (.CT)
 
