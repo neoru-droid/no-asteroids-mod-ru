@@ -1,9 +1,13 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#user-content-ru)
+[Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.github.io/en/games/no-asteroids/)
 
 # No Asteroids - SX-19 Onboard Terminal v1.7 & Cheat Engine Table (.CT)
 
 SX-19 Onboard Terminal overlay for Windows, Steam Deck, and macOS (verified on Steam patch `1.0.13`, BuildID `27037923`, works on `1.0.3 - 1.0.13+` including custom asteroids), plus a Cheat Engine table (`.CT`) and a `rev: 7` starter save with `1,100,000` credits. Works in single-player and as co-op host; active toggles turn off automatically when joining someone else's lobby, and all shift options start off. All builds and updates are open to everyone; support on [Boosty](https://boosty.to/cd_tixo) is completely voluntary.
+
+**[Video demo, screenshots & download on the Showcase](https://neoru-droid.github.io/en/games/no-asteroids/)**
+
+Mirror: [GitHub Releases](https://github.com/neoru-droid/no-asteroids-mod-ru/releases/latest) · Optional support & patch alerts: [Boosty](https://boosty.to/cd_tixo/posts/e3df6474-7865-4719-8a58-c84be12d93ea)
 
 Note: `NoAsteroids-ModMenu-RU-v1.7.zip` is in release `v1.7.0`, while `NoAsteroids-CheatTable-RU-v1.6.zip` and the starter save are in release `v1.6.0` under [GitHub Releases](https://github.com/neoru-droid/no-asteroids-mod-ru/releases).
 
@@ -56,7 +60,6 @@ Note: `NoAsteroids-ModMenu-RU-v1.7.zip` is in release `v1.7.0`, while `NoAsteroi
 
 - [GitHub Releases](https://github.com/neoru-droid/no-asteroids-mod-ru/releases)
 - [Game page with demo video and screenshots](https://neoru-droid.github.io/en/games/no-asteroids/)
-- [Telegram @neoru_droid (updates and patch fixes)](https://t.me/neoru_droid)
 - [Boosty (optional voluntary support)](https://boosty.to/cd_tixo)
 
 Author: **neoru-droid**
@@ -69,6 +72,10 @@ Author: **neoru-droid**
 # No Asteroids - Бортовой терминал SX-19 v1.7 и таблица Cheat Engine (.CT)
 
 Сделал бортовой терминал SX-19 для Windows, Steam Deck и macOS, плюс таблицу Cheat Engine и стартовое сохранение на `1 100 000` кредитов. Проверено на сборке Steam `1.0.13` (BuildID `27037923`, подходит для `1.0.3 - 1.0.13+`, включая кастомные астероиды). Терминал работает в одиночной игре и у хоста в кооперативе; в чужом лобби активные переключатели выключаются сами, а все сменные режимы стартуют выключенными. Все сборки и обновления открыты сразу для всех, поддержка на [Boosty](https://boosty.to/cd_tixo) полностью добровольная.
+
+**[Видео-демо, скриншоты и файлы на витрине](https://neoru-droid.github.io/games/no-asteroids/)**
+
+Зеркало: [GitHub Releases](https://github.com/neoru-droid/no-asteroids-mod-ru/releases/latest) · Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/e3df6474-7865-4719-8a58-c84be12d93ea) · [Telegram @neoru_droid](https://t.me/neoru_droid)
 
 В `v1.7` установка на Windows переведена на `Установить_SX19.bat` и `Удалить_SX19.bat`, в шапке терминала есть переключение русского и английского языка. Архив SX-19 (`NoAsteroids-ModMenu-RU-v1.7.zip`) лежит в релизе `v1.7.0`, а таблица Cheat Engine (`NoAsteroids-CheatTable-RU-v1.6.zip`) и стартовое сохранение формата `rev: 7` - в релизе `v1.6.0` в [GitHub Releases](https://github.com/neoru-droid/no-asteroids-mod-ru/releases).
 
