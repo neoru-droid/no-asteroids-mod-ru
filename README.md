@@ -1,61 +1,61 @@
 <!-- NEORU_EN_START -->
 [Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.com/en/games/no-asteroids/)
 
-# No Asteroids - SX-19 Onboard Terminal v1.8 & Cheat Engine Table (.CT)
+# No Asteroids - Мод-меню [EN / RU]
 
-SX-19 Onboard Terminal overlay for Windows, Steam Deck, and macOS (verified on Steam patch `1.0.15`, BuildID `27142596`, works on `1.0.3 - 1.0.15+`), plus an updated Cheat Engine table (`v1.7`) and a `rev: 7` starter save with `1,100,000` credits. Works in single-player and as co-op host; active toggles turn off automatically when joining someone else's lobby, and all shift options start off. All builds and updates are open to everyone; support on [Boosty](https://boosty.to/cd_tixo) is completely voluntary.
+I rebuilt the SX-19 Onboard Terminal and both classic Cheat Engine tables (`v2.0`) for the current Steam build (`1.1.2`, BuildID `27577713`) after the game switched to its new engine. It runs on Windows and Steam Deck / Proton, starts with all shift toggles off, and works in single-player or as co-op host (active toggles switch off automatically when joining another player's lobby). All builds are free and open; support on [Boosty](https://boosty.to/cd_tixo) is completely voluntary.
 
 **[Video demo, screenshots & download on the Showcase](https://neoru-droid.com/en/games/no-asteroids/)**
 
 Mirror: [GitHub Releases](https://github.com/neoru-droid/no-asteroids-mod-ru/releases/latest) · Optional support & patch alerts: [Boosty](https://boosty.to/cd_tixo/posts/e3df6474-7865-4719-8a58-c84be12d93ea)
 
-Download `NoAsteroids-ModMenu-RU-v1.8.zip` and `NoAsteroids-CheatTable-RU-v1.7.zip` in release `v1.8.0` under [GitHub Releases](https://github.com/neoru-droid/no-asteroids-mod-ru/releases) (the `rev: 7` starter save is also available in Releases).
+Download `NoAsteroids-ModMenu-v2.0.zip`, `NoAsteroids-CheatTable-RU-v2.0.zip`, and `NoAsteroids-CheatTable-EN-v2.0.zip` in release `v2.0.0` under [GitHub Releases](https://github.com/neoru-droid/no-asteroids-mod-ru/releases).
 
 ![SX-19 Onboard Terminal for No Asteroids](docs/screenshots/cover_wide.png)
+
+## What Changed in v2.0
+
+- Full rebuild for Steam BuildID `27577713` (`v1.1.2`) with Windows and Steam Deck / Proton support, compact corner mini-HUD, and `Alt+0` Panic Reset.
+- Classic Cheat Engine tables (`RU` and `EN`, 12 scripts each) rebuilt for BuildID `27577713` with automatic process attachment and reversible toggles.
 
 ## Features (16 Options)
 
 - **Shift & Suit**: infinite `O2` oxygen, infinite `H2O2` jetpack fuel, unlimited cargo hold, refill explosives, heavy charges, boosters, beacons, and grenades, movement and jump speed (`1x / 1.5x / 2x / 3x`), and instant return to lander.
-- **Drill & Ship**: drill power and radius (`1x / 2x / 3x / 5x`), unlock all tools, ship weapon slots, and tractor beam, max suit and jetpack skills, Drones & Upgrades (all drones, solar panels, drill, ship gun, and heavy charge upgrades), **Ship Gun Battery** (fire manual ship guns without battery drain), and **Cleaner Bot & Deck** (deck repair, upgraded washer, and cleaning drone).
-- **Resources & Time**: add `+100,000` or `+1,000,000` credits, push the impact countdown back by `+10` days, and freeze the day timer so finished shifts do not bring impact closer.
-- **Interface**: built-in Russian and English language switch right in the SX-19 header.
-- **Cheat Engine Table (`NoAsteroids_RU_v1.7.CT`)**: updated for `1.0.15` (fixed Player resolver after single-mode jetpack changes). Auto-detects the active `No Asteroids.exe` process; covers credits (`+100,000` / `+1,000,000`), infinite `O2`, unlimited cargo (`999,999`), infinite `H2O2` jetpack, `2x` speed, infinite explosive charges, ship weapon slots and tractor beam, `+10` days, and day timer freeze. Toggle entries one by one (do not use `Ctrl+A`); cargo and speed revert when unchecked.
+- **Drill & Ship**: drill power and radius (`1x / 2x / 3x / 5x`), unlock all tools, 6 ship weapon slots, and tractor beam, max suit and jetpack skills, drones and upgrades, ship gun battery without drain, and cleaner bot & deck repair.
+- **Resources & Time**: add `+100,000` or `+1,000,000` credits, push the impact countdown back by `+10` days, and freeze the day timer.
+- **Interface**: built-in `RU / EN` language switch, UI scale (`80%` to `200%`), and corner mini-HUD.
+- **Cheat Engine Tables (`NoAsteroids_EN_v2.0.CT`, `NoAsteroids_RU_v2.0.CT`)**: 12 scripts covering credits (`+100k / +1M`), `O2`, cargo (`999,999`), `H2O2`, `2x` speed & jump, explosive charges, gun battery, 6 weapon slots & tractor beam, max tool upgrades, `+10` days, and day timer freeze. Toggle entries one by one (do not use `Ctrl+A`); cargo and speed revert when unchecked.
 
 ## Screenshots
 
-| Shift & Suit (O2 and H2O2 Jetpack) | Drill, Ship, Gun Battery & Cleaner Bot |
+| Shift & Suit (O2 and H2O2 Jetpack) | Drill & Ship (Gun Battery & Upgrades) |
 | :---: | :---: |
-| ![SX-19 Shift and Suit tab over live 1.0.15](docs/screenshots/02_sx19_suit.png) | ![SX-19 Drill, Ship, Ship Gun Battery and Cleaner Bot tab](docs/screenshots/03_sx19_drill.png) |
+| ![SX-19 Shift and Suit tab over live gameplay](docs/screenshots/en_01_suit_v20.png) | ![SX-19 Drill and Ship tab over live gameplay](docs/screenshots/en_02_drill_ship_v20.png) |
 
-| Resources & Day Timer Freeze | Cheat Engine Table v1.7 on 1.0.15 |
+| Steam Deck 1280x800 Layout | Cheat Engine Table v2.0 (EN, 12 Scripts) |
 | :---: | :---: |
-| ![SX-19 Resources tab with 1,100,000 credits and timer freeze](docs/screenshots/04_sx19_resources.png) | ![Cheat Engine Table v1.7 for No Asteroids 1.0.15](docs/screenshots/ce_1.png) |
-
-| Starter Save (1,100,000 Credits Aboard Ship) |
-| :---: |
-| ![Starter save aboard the ship with 1,100,000 credits](docs/screenshots/01_gameplay_clean.png) |
+| ![SX-19 Steam Deck 1280x800 layout](docs/screenshots/en_03_deck_v20.png) | ![Cheat Engine Table v2.0 EN over live gameplay](docs/screenshots/en_04_ct_v20.png) |
 
 ## Controls
 
-- `F1` or `F2` (macOS also `Cmd+Shift+M`, gamepad `L3 + R3`): open or close SX-19 terminal.
-- `Q / E`: switch tabs (input is captured while the terminal is open so it does not roll the character).
-- `Arrows / Enter`: toggle options, `Esc`: close.
+- `F1` or `F2` (gamepad `L3 + R3`): open or close SX-19 terminal.
+- `Q / E`: switch tabs (input stays captured while open).
+- `Arrows / Enter`: toggle options, `Alt+1..8`: quick toggles, `Alt+0`: Panic Reset, `Esc`: close.
 
 ## Install
 
-- **Windows**: download `NoAsteroids-ModMenu-RU-v1.8.zip` from [GitHub Releases](https://github.com/neoru-droid/no-asteroids-mod-ru/releases), extract the full folder, and run `Установить_SX19.bat`. After Steam updates, run it again and the backup refreshes automatically. Run `Удалить_SX19.bat` to restore original files.
-- **Steam Deck / Linux**: in Desktop Mode, unpack the archive and run `chmod +x ./install-steamdeck.sh && ./install-steamdeck.sh --install`. Uninstall: `./install-steamdeck.sh --uninstall`.
-- **macOS**: unpack the archive and open `install-macos.command` (or run `sh ./install-steamdeck.sh --install`). Uninstall: `sh ./install-steamdeck.sh --uninstall`.
-- **Cheat Engine (`.CT`)**: open `NoAsteroids_RU_v1.7.CT` from `NoAsteroids-CheatTable-RU-v1.7.zip` in Cheat Engine `7.5+`, start the game, and toggle scripts one by one.
-- **Starter Save (`rev: 7`)**: close the game, open `%APPDATA%\No Asteroids\Local Storage` (macOS: `~/Library/Application Support/No Asteroids/Local Storage`), back up the existing `leveldb` folder, copy the new `leveldb` folder from the archive, and launch the game -> Continue.
+- **Windows**: extract `NoAsteroids-ModMenu-v2.0.zip` and run `Install_SX19.bat` (or `Установить_SX19.bat` for Russian prompts). The script backs up original files in `trainer_backup_orig` and leaves any unrelated `d3d12.dll` untouched. Run `Uninstall_SX19.bat` (or `Удалить_SX19.bat`) to restore.
+- **Steam Deck / Linux Proton**: extract the archive, run `chmod +x ./install-steamdeck.sh && ./install-steamdeck.sh --install`, and set Steam Launch Options to `WINEDLLOVERRIDES="version=n,b" %command%`. Uninstall: `./install-steamdeck.sh --uninstall`.
+- **Cheat Engine (`.CT`)**: open `NoAsteroids_EN_v2.0.CT` (or `NoAsteroids_RU_v2.0.CT`) in Cheat Engine `7.4+`, launch the game, and toggle scripts one by one.
 
 ## VirusTotal & SHA-256
 
 | File | Result | SHA-256 | Report |
 | :--- | :---: | :--- | :--- |
-| `NoAsteroids-ModMenu-RU-v1.8.zip` | 0 / 64 | `8bb8851d29238cfe708552a3269e279ce4c4e3bc0e91a885b7c3718e22c984e7` | [Open](https://www.virustotal.com/gui/file/8bb8851d29238cfe708552a3269e279ce4c4e3bc0e91a885b7c3718e22c984e7) |
-| `NoAsteroids-CheatTable-RU-v1.7.zip` | 0 / 63 | `2edf09be077be0f16e42d33a41d78a1fd683e5750b63a320d734c7fa19274261` | [Open](https://www.virustotal.com/gui/file/2edf09be077be0f16e42d33a41d78a1fd683e5750b63a320d734c7fa19274261) |
-| `NoAsteroids_RU_v1.7.CT` | 0 / 61 | `33b07d2dfd7b6ee9ea88b468c151e08da953a13e3d691a73d8d6cf926597ed90` | [Open](https://www.virustotal.com/gui/file/33b07d2dfd7b6ee9ea88b468c151e08da953a13e3d691a73d8d6cf926597ed90) |
+| `NoAsteroids-ModMenu-v2.0.zip` | 0 / 66 | `e9fc8c615c602ab30cefc411e4357c89ac51ee8b74d73178da72b17a40c69f7b` | [Open](https://www.virustotal.com/gui/file/e9fc8c615c602ab30cefc411e4357c89ac51ee8b74d73178da72b17a40c69f7b) |
+| `version.dll` | 0 / 70 | `beb1169ed86797a35463b96070c0359af2e766c511f27f57637449e6e827fa1c` | [Open](https://www.virustotal.com/gui/file/beb1169ed86797a35463b96070c0359af2e766c511f27f57637449e6e827fa1c) |
+| `NoAsteroids-CheatTable-RU-v2.0.zip` | 0 / 65 | `0afca685dd2addc6500d8243c6190bc01e1c42107a2b304b1a6ca6d7a036bc83` | [Open](https://www.virustotal.com/gui/file/0afca685dd2addc6500d8243c6190bc01e1c42107a2b304b1a6ca6d7a036bc83) |
+| `NoAsteroids-CheatTable-EN-v2.0.zip` | 0 / 65 | `5670b2458931540a99f0105b58091eb39b5592872a0d0c73af1aafbbe84392ff` | [Open](https://www.virustotal.com/gui/file/5670b2458931540a99f0105b58091eb39b5592872a0d0c73af1aafbbe84392ff) |
 
 ## Links
 
@@ -70,52 +70,58 @@ Author: **neoru-droid**
 
 <a id="user-content-ru"></a>
 
-# No Asteroids - Бортовой терминал SX-19 v1.8 и таблица Cheat Engine (.CT)
+# No Asteroids - Мод-меню [EN / RU]
 
-Сделал бортовой терминал SX-19 для Windows, Steam Deck и macOS, плюс обновлённую таблицу Cheat Engine (`v1.7`) и стартовое сохранение на `1 100 000` кредитов. Проверено на свежем патче Steam `1.0.15` (BuildID `27142596`, подходит для `1.0.3 - 1.0.15+`). Терминал работает в одиночной игре и у хоста в кооперативе; в чужом лобби активные переключатели выключаются сами, а все сменные режимы стартуют выключенными. Все сборки и обновления открыты сразу для всех, поддержка на [Boosty](https://boosty.to/cd_tixo) полностью добровольная.
+Я полностью пересобрал бортовой терминал SX-19 и обе классические таблицы Cheat Engine (`v2.0`) под актуальную сборку Steam (`1.1.2`, BuildID `27577713`) после переезда игры на новый движок. Выпуск работает на Windows и Steam Deck / Proton: все переключатели стартуют выключенными, а при входе в чужое кооперативное лобби отключаются сами. Все файлы бесплатны и открыты для всех; поддержка на [Boosty](https://boosty.to/cd_tixo) полностью добровольная.
 
 **[Видео-демо, скриншоты и файлы на витрине](https://neoru-droid.com/games/no-asteroids/)**
 
 Зеркало: [GitHub Releases](https://github.com/neoru-droid/no-asteroids-mod-ru/releases/latest) · Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/e3df6474-7865-4719-8a58-c84be12d93ea) · [Telegram @neoru_droid](https://t.me/neoru_droid)
 
-В `v1.8` обновил установщик под новую структуру патча `1.0.15`, добавил поддержку тяжёлых зарядов, ускорителей, новых апгрейдов зарядов и солнечных панелей, плюс две новые кнопки во вкладку «Бур и корабль»: бесконечную батарею ручных орудий корабля и открытие дрона-уборщика. В таблице Cheat Engine `v1.7` починил джетпак и ускорение 2x после изменений джетпака в `1.0.15`. Оба архива (`NoAsteroids-ModMenu-RU-v1.8.zip` и `NoAsteroids-CheatTable-RU-v1.7.zip`) лежат в релизе `v1.8.0` в [GitHub Releases](https://github.com/neoru-droid/no-asteroids-mod-ru/releases).
+## Что нового в v2.0
+
+- Пересборка под Steam BuildID `27577713` (`1.1.2`) для Windows и Steam Deck / Proton, компактный угловой мини-HUD и сброс всех функций по `Alt+0`.
+- Обе таблицы Cheat Engine (`RU` и `EN`, по 12 скриптов) переработаны под BuildID `27577713` с автоподключением к процессу игры и возвратом значений при снятии галочек.
 
 ![Бортовой терминал SX-19 для No Asteroids](docs/screenshots/cover_wide.png)
 
 ## Что умеет терминал SX-19 (16 функций)
 
-- **Смена и скафандр:** бесконечный кислород O2, топливо джетпака H2O2, безлимитный трюм, пополнение взрывчатки, тяжёлых зарядов, ускорителей, буровых, маяков и гранат, скорость бега и прыжка (`1x`, `1.5x`, `2x`, `3x`) и мгновенный возврат к челноку.
-- **Бур и корабль:** мощность и радиус бура (`1x`, `2x`, `3x`, `5x`), открытие всех инструментов, слотов орудий корабля и тягового луча, максимальные навыки скафандра и джетпака, дроны, солнечные панели и все апгрейды на максимум, **батарея орудий** (стрельба с места стрелка без разряда батареи) и **дрон-уборщик и палуба** (ремонт отсеков, мойка и дрон-уборщик).
-- **Ресурсы и время:** начисление `+100 000` и `+1 000 000` кредитов, откат таймера на `+10` дней до удара и заморозка счётчика дней, чтобы завершённые смены не приближали столкновение.
-- **Таблица Cheat Engine (`NoAsteroids_RU_v1.7.CT`):** сама находит нужный процесс среди нескольких `No Asteroids.exe`; включает кредиты (`+100 000` и `+1 000 000`), кислород O2, безлимитный трюм (`999 999`), топливо H2O2, скорость `2x`, заряды взрывчатки, слоты орудий и тяговый луч, `+10` дней и заморозку таймера. Включай пункты по одному (не через `Ctrl+A`); при снятии галочек трюм и скорость возвращаются назад.
+- **Смена и скафандр:** бесконечный кислород O2, топливо джетпака H2O2, безлимитный трюм, пополнение взрывчатки, тяжёлых зарядов, ускорителей, маяков и гранат, скорость бега и прыжка (`1x`, `1.5x`, `2x`, `3x`) и мгновенный возврат к челноку.
+- **Бур и корабль:** мощность и радиус бура (`1x`, `2x`, `3x`, `5x`), открытие всех инструментов, 6 слотов орудий корабля и тягового луча, максимальные навыки скафандра, дроны и апгрейды, батарея орудий корабля без разряда, дрон-уборщик и ремонт палубы.
+- **Ресурсы и время:** начисление `+100 000` и `+1 000 000` кредитов, откат таймера на `+10` дней до удара и заморозка счётчика дней.
+- **Таблица Cheat Engine (`NoAsteroids_RU_v2.0.CT`, `NoAsteroids_EN_v2.0.CT`):** 12 скриптов (кредиты `+100 000` / `+1 000 000`, O2, трюм `999 999`, H2O2, скорость `2x`, заряды взрывчатки, батарея орудий, 6 слотов орудий и тяговый луч, улучшения бура, `+10` дней и заморозка таймера). Включай пункты по одному (не через `Ctrl+A`); трюм и скорость возвращаются назад при снятии галочек.
 
 ## Скриншоты из игры
 
-| Смена и скафандр (O2 и джетпак H2O2) | Бур, корабль, батарея орудий и дрон-уборщик |
+| Смена и скафандр (O2 и джетпак H2O2) | Бур и корабль (батарея орудий и апгрейды) |
 | :---: | :---: |
-| ![Смена и скафандр поверх живой игры 1.0.15](docs/screenshots/02_sx19_suit.png) | ![Вкладка бура, батареи орудий и дрона-уборщика](docs/screenshots/03_sx19_drill.png) |
+| ![Смена и скафандр поверх живой игры](docs/screenshots/ru_01_suit_v20.png) | ![Бур и корабль поверх живой игры](docs/screenshots/ru_02_drill_ship_v20.png) |
 
-| Ресурсы и заморозка таймера дней | Таблица Cheat Engine v1.7 под 1.0.15 |
+| Steam Deck 1280x800 (компактный масштаб) | Таблица Cheat Engine v2.0 (RU, 12 скриптов) |
 | :---: | :---: |
-| ![Ресурсы: баланс 1 100 000 кредитов и заморозка дней](docs/screenshots/04_sx19_resources.png) | ![Таблица Cheat Engine v1.7 для No Asteroids 1.0.15](docs/screenshots/ce_1.png) |
-
-| Стартовое сохранение (1 100 000 кредитов на борту) |
-| :---: |
-| ![Стартовое сохранение на борту корабля](docs/screenshots/01_gameplay_clean.png) |
+| ![Компактный режим Steam Deck 1280x800](docs/screenshots/ru_03_deck_v20.png) | ![Таблица Cheat Engine v2.0 на русском](docs/screenshots/ru_04_ct_v20.png) |
 
 ## Управление
 
-- `F1` или `F2` (на Mac также `Cmd+Shift+M`, на геймпаде `L3 + R3`) - открыть или закрыть терминал.
-- `Q / E` - переключение вкладок (пока окно открыто, клавиши не передаются в игру и персонаж не кренится).
-- `Стрелки / Enter` - выбор пунктов, `Esc` - закрыть.
+- `F1` или `F2` (на геймпаде `L3 + R3`) - открыть или закрыть терминал.
+- `Q / E` - переключение вкладок (клавиши не уходят в игру, пока меню открыто).
+- `Стрелки / Enter` - переключение пунктов, `Alt+1..8` - быстрые клавиши, `Alt+0` - сброс, `Esc` - закрыть.
 
 ## Установка и удаление
 
-- **Windows:** скачай `NoAsteroids-ModMenu-RU-v1.8.zip` из [GitHub Releases](https://github.com/neoru-droid/no-asteroids-mod-ru/releases), распакуй и запусти `Установить_SX19.bat`. После обновлений игры в Steam просто запусти установку ещё раз, резервная копия обновится сама. Для возврата исходных файлов запусти `Удалить_SX19.bat`.
-- **Steam Deck / Linux:** в Desktop Mode распакуй архив и выполни `chmod +x ./install-steamdeck.sh && ./install-steamdeck.sh --install`. Для удаления: `./install-steamdeck.sh --uninstall`.
-- **macOS:** распакуй архив и открой `install-macos.command` (или выполни `sh ./install-steamdeck.sh --install`). Для удаления: `sh ./install-steamdeck.sh --uninstall`.
-- **Cheat Engine (`.CT`):** открой `NoAsteroids_RU_v1.7.CT` из `NoAsteroids-CheatTable-RU-v1.7.zip` в Cheat Engine `7.5+`, запусти игру и включай нужные пункты по одному.
-- **Стартовое сохранение (`rev: 7`):** закрой игру, открой `%APPDATA%\No Asteroids\Local Storage` (на macOS `~/Library/Application Support/No Asteroids/Local Storage`), сделай копию старой папки `leveldb`, скопируй новую `leveldb` из архива и запусти игру -> «Продолжить».
+- **Windows:** распакуй `NoAsteroids-ModMenu-v2.0.zip` и запусти `Установить_SX19.bat` (или `Install_SX19.bat`). Скрипт сохраняет резервную копию в `trainer_backup_orig` и не трогает сторонний `d3d12.dll`. Для отката запусти `Удалить_SX19.bat` (или `Uninstall_SX19.bat`).
+- **Steam Deck / Linux Proton:** распакуй архив, выполни `chmod +x ./install-steamdeck.sh && ./install-steamdeck.sh --install`, а в параметрах запуска Steam укажи `WINEDLLOVERRIDES="version=n,b" %command%`. Удаление: `./install-steamdeck.sh --uninstall`.
+- **Cheat Engine (`.CT`):** открой `NoAsteroids_RU_v2.0.CT` (или `NoAsteroids_EN_v2.0.CT`) в Cheat Engine `7.4+`, запусти игру и включай пункты по одному.
+
+## VirusTotal и SHA-256
+
+| Файл | Результат | SHA-256 | Отчёт |
+| :--- | :---: | :--- | :--- |
+| `NoAsteroids-ModMenu-v2.0.zip` | 0 / 66 | `e9fc8c615c602ab30cefc411e4357c89ac51ee8b74d73178da72b17a40c69f7b` | [Открыть](https://www.virustotal.com/gui/file/e9fc8c615c602ab30cefc411e4357c89ac51ee8b74d73178da72b17a40c69f7b) |
+| `version.dll` | 0 / 70 | `beb1169ed86797a35463b96070c0359af2e766c511f27f57637449e6e827fa1c` | [Открыть](https://www.virustotal.com/gui/file/beb1169ed86797a35463b96070c0359af2e766c511f27f57637449e6e827fa1c) |
+| `NoAsteroids-CheatTable-RU-v2.0.zip` | 0 / 65 | `0afca685dd2addc6500d8243c6190bc01e1c42107a2b304b1a6ca6d7a036bc83` | [Открыть](https://www.virustotal.com/gui/file/0afca685dd2addc6500d8243c6190bc01e1c42107a2b304b1a6ca6d7a036bc83) |
+| `NoAsteroids-CheatTable-EN-v2.0.zip` | 0 / 65 | `5670b2458931540a99f0105b58091eb39b5592872a0d0c73af1aafbbe84392ff` | [Открыть](https://www.virustotal.com/gui/file/5670b2458931540a99f0105b58091eb39b5592872a0d0c73af1aafbbe84392ff) |
 
 ## Ссылки
 
